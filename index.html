@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="bn">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Hridoy Skye</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <main class="game-shell">
+      <div class="scene" aria-hidden="true">
+        <div class="sun"></div>
+        <div class="horizon"></div>
+      </div>
+
+      <section id="menu" class="menu" aria-label="Hridoy Skye মেনু">
+        <header class="menu-header">
+          <div>
+            <p class="eyebrow">PERSONAL OFFLINE MENU</p>
+            <h1>Hridoy Skye</h1>
+          </div>
+          <div class="status">
+            <span>অফলাইন</span>
+            <span id="target-status">01.003.001 · যাচাই হয়নি</span>
+          </div>
+        </header>
+
+        <div class="menu-body">
+          <nav id="categories" class="categories" aria-label="বিভাগ"></nav>
+          <div id="feature-list" class="feature-list" role="list"></div>
+          <aside id="details" class="details" aria-live="polite"></aside>
+        </div>
+
+        <footer class="controls">
+          <span><b>R1</b> / <b>লেভেল ডান</b> বিভাগ</span>
+          <span><b>ডিপ্যাড ↑↓</b> নির্বাচন</span>
+          <span><b>×</b> চালু/বন্ধ</span>
+          <span><b>○</b> বন্ধ</span>
+        </footer>
+      </section>
+    </main>
+
+    <script type="module" src="./src/app.js"></script>
+  </body>
+</html>

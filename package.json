@@ -1,0 +1,9 @@
+{
+  "name": "hridoy-skye-mod-menu",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "check": "node --check src/menu-core.js && node --check src/features.js && node --check src/app.js"
+  }
+}
