@@ -1,44 +1,52 @@
 <!doctype html>
-<html lang="bn">
+<html lang="en">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#07111c">
     <title>Hridoy Skye</title>
     <link rel="icon" href="data:,">
     <link rel="stylesheet" href="./styles.css">
   </head>
   <body>
-    <main class="game-shell">
-      <div class="scene" aria-hidden="true">
-        <div class="sun"></div>
-        <div class="horizon"></div>
+    <main class="game-screen">
+      <div class="game-backdrop" aria-hidden="true">
+        <div class="sunset"></div>
+        <div class="city city-back"></div>
+        <div class="city city-front"></div>
+        <div class="road"></div>
       </div>
 
-      <section id="menu" class="menu" aria-label="Hridoy Skye মেনু">
+      <section id="menu" class="mod-menu" aria-label="Hridoy Skye mod menu">
         <header class="menu-header">
-          <div>
-            <p class="eyebrow">PERSONAL OFFLINE MENU</p>
+          <div class="brand-art">
+            <p class="brand-kicker">OFFLINE STORY MODE</p>
             <h1>Hridoy Skye</h1>
+            <p class="brand-subtitle">PERSONAL MOD MENU</p>
           </div>
-          <div class="status">
-            <span>অফলাইন</span>
-            <span id="target-status">01.003.001 · যাচাই হয়নি</span>
+          <div class="menu-meta">
+            <span>MOCK / UNVERIFIED</span>
+            <span>PPSA38500 · 01.003.001</span>
           </div>
         </header>
 
-        <div class="menu-body">
-          <nav id="categories" class="categories" aria-label="বিভাগ"></nav>
-          <div id="feature-list" class="feature-list" role="list"></div>
-          <aside id="details" class="details" aria-live="polite"></aside>
-        </div>
+        <nav class="category-bar" aria-label="Menu category">
+          <button id="previous-category" class="category-arrow" type="button" aria-label="Previous category">‹</button>
+          <span id="category-name" class="category-name"></span>
+          <span id="category-count" class="category-count"></span>
+          <button id="next-category" class="category-arrow" type="button" aria-label="Next category">›</button>
+        </nav>
 
-        <footer class="controls">
-          <span><b>R1</b> / <b>লেভেল ডান</b> বিভাগ</span>
-          <span><b>ডিপ্যাড ↑↓</b> নির্বাচন</span>
-          <span><b>×</b> চালু/বন্ধ</span>
-          <span><b>○</b> বন্ধ</span>
+        <div id="feature-list" class="feature-list" role="list" aria-label="Features"></div>
+
+        <footer class="menu-footer" aria-label="Controls">
+          <span><b>↑↓</b> MOVE</span>
+          <span><b>×</b> SELECT</span>
+          <span><b>○</b> BACK</span>
+          <span><b>L1/R1</b> CATEGORY</span>
         </footer>
       </section>
+      <div id="notice" class="notice" role="status" hidden></div>
     </main>
 
     <script type="module" src="./src/app.js"></script>

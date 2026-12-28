@@ -37,7 +37,8 @@ npm test
 - Arrow Up/Down: feature navigation
 - Arrow Left/Right: adjust numeric or selection values
 - Enter/X: activate
-- Escape/Backspace/C: close
+- Escape/Backspace/O: close
+- F4/Home: toggle menu visibility
 
 Browser Gamepad API supports L1, R1, D-pad, Cross, and Circle.
 
